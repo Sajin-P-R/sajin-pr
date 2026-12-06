@@ -1,5 +1,4 @@
-# sajin-pr
-My Professional Finance &amp; Analytics Portfolio
+
 # Hi, I'm Sajin P R 
 
 ### MBA Graduate | Finance | Accounting | Data Analytics
